@@ -23,3 +23,11 @@ Finalmente, se ajustan los elementos de lanzamiento: la honda y el mecanismo de 
 
 ![alt text](image-4.png)
 
+## Agradecimientos
+
+Gracias a https://gemini.google.com/app/f6a785f1e6328b23?hl=es por la información de la sección Instalación.
+
+Gracias también a https://es.wikipedia.org/wiki/Wikipedia:Portada por la información de la sección Presentación.
+
+Y gracias a la hoja de ruta de https://frill-gallium-c8c.notion.site/Instrucciones-B-28f2c92cd8fd81e0a808d6fc7cc1bf11 para saber qué hacer paso a paso para la realización del trabajo.
+
