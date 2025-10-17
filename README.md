@@ -21,5 +21,5 @@ Una vez que la base es estable, el siguiente paso crucial es montar el brazo lan
 
 Finalmente, se ajustan los elementos de lanzamiento: la honda y el mecanismo de liberación. La honda se sujeta al extremo largo del brazo y es una bolsa o red que sostiene el proyectil, aumentando la longitud efectiva de la palanca y, por lo tanto, la velocidad de salida del proyectil. Uno de los puntos de sujeción de la honda en el brazo está diseñado para soltarse en el momento preciso del lanzamiento (el mecanismo de liberación), lo que permite que el proyectil salga despedido con la trayectoria correcta. Los ingenieros y artilleros medievales realizaban meticulosas pruebas y ajustes en la posición del fulcro, el peso del contrapeso y la longitud de la honda para optimizar la trayectoria y el alcance, lo que convertía la instalación de un trebuchet no solo en un acto de construcción sino también en una tarea de ingeniería balística práctica.
 
-![alt text](image-3.png)
+![alt text](image-4.png)
 
